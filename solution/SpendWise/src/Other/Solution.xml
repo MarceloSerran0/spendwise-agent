@@ -83,6 +83,7 @@
       <RootComponent type="1" schemaName="msd_expense" behavior="0" />
       <RootComponent type="1" schemaName="msd_expensepolicy" behavior="0" />
       <RootComponent type="1" schemaName="msd_vendor" behavior="0" />
+      <RootComponent type="29" id="{c817ea40-c7ed-f111-84ea-7ced8db0fe1c}" behavior="0" />
     </RootComponents>
     <MissingDependencies />
   </SolutionManifest>
