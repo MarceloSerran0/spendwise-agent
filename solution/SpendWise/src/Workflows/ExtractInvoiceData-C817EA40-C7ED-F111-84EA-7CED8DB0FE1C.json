@@ -52,7 +52,9 @@
                   }
                 }
               },
-              "required": []
+              "required": [
+                "file"
+              ]
             }
           }
         }
@@ -63,7 +65,15 @@
             "Processar_faturas": {
               "runAfter": {},
               "metadata": {
-                "operationMetadataId": "b80cb893-958f-4cb7-ad62-ce930aced11c"
+                "operationMetadataId": "b80cb893-958f-4cb7-ad62-ce930aced11c",
+                "flowSystemMetadata": {
+                  "portalOperationId": "aibuilderpredict_invoiceprocessingpretrained",
+                  "portalOperationGroup": "aibuilder",
+                  "portalOperationApiDisplayNameOverride": "AI Builder",
+                  "portalOperationIconOverride": "https://content.powerapps.com/resource/makerx/static/pauto/images/designeroperations/aibuilderIcon2026.8e878397.png",
+                  "portalOperationBrandColorOverride": "#0A76C4",
+                  "portalOperationApiTierOverride": "Standard"
+                }
               },
               "type": "OpenApiConnection",
               "inputs": {
@@ -107,10 +117,10 @@
                   "vendorname": "@{outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/vendorName/valueText']}",
                   "invoiceid": "@{outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/invoiceId/valueText']}",
                   "invoicedate": "@{outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/invoiceDate/valueDate']}",
-                  "invoicetotal": "@{outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/invoiceTotal/valueNumber']}",
                   "currencycode": "@{coalesce(outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/invoiceTotal/currencyCode'], outputs('Detect_currency'))}",
-                  "confidence": "@{outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/invoiceTotal/confidence']}",
-                  "status": "success"
+                  "status": "success",
+                  "invoicetotal": "@{string(outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/invoiceTotal/valueNumber'])}",
+                  "confidence": "@{string(outputs('Processar_faturas')?['body/responsev2/predictionOutput/result/fields/invoiceTotal/confidence'])}"
                 },
                 "schema": {
                   "type": "object",
@@ -130,23 +140,23 @@
                       "x-ms-dynamically-added": true,
                       "type": "string"
                     },
-                    "invoicetotal": {
-                      "title": "InvoiceTotal",
-                      "x-ms-dynamically-added": true,
-                      "type": "number"
-                    },
                     "currencycode": {
                       "title": "CurrencyCode",
                       "x-ms-dynamically-added": true,
                       "type": "string"
                     },
-                    "confidence": {
-                      "title": "Confidence",
-                      "x-ms-dynamically-added": true,
-                      "type": "number"
-                    },
                     "status": {
                       "title": "Status",
+                      "x-ms-dynamically-added": true,
+                      "type": "string"
+                    },
+                    "invoicetotal": {
+                      "title": "InvoiceTotal",
+                      "x-ms-dynamically-added": true,
+                      "type": "string"
+                    },
+                    "confidence": {
+                      "title": "Confidence",
                       "x-ms-dynamically-added": true,
                       "type": "string"
                     }
@@ -176,10 +186,10 @@
                   "vendorname": "@{''}",
                   "invoiceid": "@{''}",
                   "invoicedate": "@{''}",
-                  "invoicetotal": "0",
                   "currencycode": "@{''}",
-                  "confidence": "0",
-                  "status": "error"
+                  "status": "error",
+                  "invoicetotal": "0",
+                  "confidence": "0"
                 },
                 "schema": {
                   "type": "object",
@@ -199,23 +209,23 @@
                       "x-ms-dynamically-added": true,
                       "type": "string"
                     },
-                    "invoicetotal": {
-                      "title": "InvoiceTotal",
-                      "x-ms-dynamically-added": true,
-                      "type": "number"
-                    },
                     "currencycode": {
                       "title": "CurrencyCode",
                       "x-ms-dynamically-added": true,
                       "type": "string"
                     },
-                    "confidence": {
-                      "title": "Confidence",
-                      "x-ms-dynamically-added": true,
-                      "type": "number"
-                    },
                     "status": {
                       "title": "Status",
+                      "x-ms-dynamically-added": true,
+                      "type": "string"
+                    },
+                    "invoicetotal": {
+                      "title": "InvoiceTotal",
+                      "x-ms-dynamically-added": true,
+                      "type": "string"
+                    },
+                    "confidence": {
+                      "title": "Confidence",
                       "x-ms-dynamically-added": true,
                       "type": "string"
                     }
@@ -237,7 +247,7 @@
         }
       }
     },
-    "templateName": null
+    "templateName": ""
   },
   "schemaVersion": "1.0.0.0"
 }
