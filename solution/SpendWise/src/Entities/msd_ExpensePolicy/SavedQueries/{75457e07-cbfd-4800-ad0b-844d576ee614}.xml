@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{75457e07-cbfd-4800-ad0b-844d576ee614}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="msd_policyname" select="1" icon="1" preview="1">
+        <row name="result" id="msd_expensepolicyid">
+          <cell name="msd_policyname" width="300" />
+          <cell name="msd_category" width="150" />
+          <cell name="msd_maxamountusd" width="150" />
+          <cell name="msd_requiresreceipt" width="150" />
+          <cell name="msd_approvalthresholdusd" width="150" />
+          <cell name="msd_description" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="msd_expensepolicy">
+          <attribute name="msd_expensepolicyid" />
+          <attribute name="msd_policyname" />
+          <attribute name="createdon" />
+          <order attribute="msd_policyname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="msd_category" />
+          <attribute name="msd_maxamountusd" />
+          <attribute name="msd_requiresreceipt" />
+          <attribute name="msd_approvalthresholdusd" />
+          <attribute name="msd_description" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Expense Policies Ativos(as)" languagecode="1046" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

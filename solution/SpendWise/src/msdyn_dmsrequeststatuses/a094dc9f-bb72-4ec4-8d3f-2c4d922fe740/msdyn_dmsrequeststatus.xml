@@ -1,0 +1,14 @@
+<msdyn_dmsrequeststatus msdyn_dmsrequeststatusid="a094dc9f-bb72-4ec4-8d3f-2c4d922fe740">
+  <iscustomizable>1</iscustomizable>
+  <msdyn_errordetails>{"Version":"1.0","RequestErrorMessage":null,"RequestErrorCulprit":"User","EntityErrorDetails":[{"EntityName":"table","EntityErrorCulprit":"User","TaskErrors":[{"ErrorCode":-2147220890,"ErrorCodeHex":"0x80040266","ErrorName":"InvalidPrimaryKey","ErrorMessage":"Sales is not a valid primary id Guid value.","StatusCode":400,"OperationName":"RecordTransformation","ServiceRequestId":"00000000-0000-0000-0000-000000000000","ApiRequestId":"00000000-0000-0000-0000-000000000000","HelpLink":null,"InnerErrorMessage":null,"Culprit":"User","Identifier":"msd_expenseid eq null","IsSelfReferenceUpdateError":false,"ErrorLevel":"Task","ExceptionDetail":null,"RequestTimeUtc":"2026-12-01T18:48:36.2710336+00:00","RequestPayload":"{\"msd_costcenter.msd_costcenterid\": \"Sales\",\"msd_vendor.msd_vendorid\": \"Skyline Airlines\",\"msd_aiconfidence\": \"0.96\",\"msd_amount\": \"420\",\"msd_amountusd\": \"420\",\"msd_currencycode\": \"USD\",\"msd_invoicedate\": \"11/03/2026 03:00:00\",\"msd_policynotes\": \"Within travel limit and below approval threshold.\",\"msd_title\": \"Flight to New York client visit\"}"}]}],"RetryAfter":null}</msdyn_errordetails>
+  <msdyn_lookupfield_uploadrequest>
+    <msdyn_dmsrequestid>a8704234-247c-4fab-ab48-cd62029086b8</msdyn_dmsrequestid>
+  </msdyn_lookupfield_uploadrequest>
+  <msdyn_uploadendtime>12/1/2026 6:48:36 PM</msdyn_uploadendtime>
+  <msdyn_uploadstarttime>12/1/2026 6:48:36 PM</msdyn_uploadstarttime>
+  <msdyn_uploadstatus>PermanentFailed</msdyn_uploadstatus>
+  <msdyn_uploadstatusdetails>{"Version":"1.0","EntityStatusDetails":[{"EntityName":"table","EntityId":"2c140cb1-b9c5-46a3-b791-4bb2a158dc63","Status":"Failed","StartTime":"2026-12-01T18:48:36.1258757+00:00","EndTime":"2026-12-01T18:48:36.2717385+00:00","CreatedRecords":0,"UpdatedRecords":0,"DeletedRecords":0,"ErrorRecords":1}]}</msdyn_uploadstatusdetails>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <timezoneruleversionnumber>4</timezoneruleversionnumber>
+</msdyn_dmsrequeststatus>

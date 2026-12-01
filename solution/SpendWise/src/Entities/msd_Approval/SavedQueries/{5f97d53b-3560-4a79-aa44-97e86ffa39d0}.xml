@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{5f97d53b-3560-4a79-aa44-97e86ffa39d0}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="msd_approvaltitle" select="1" icon="1" preview="1">
+        <row name="result" id="msd_approvalid">
+          <cell name="msd_approvaltitle" width="300" />
+          <cell name="msd_decision" width="150" />
+          <cell name="msd_comments" width="150" />
+          <cell name="msd_decidedon" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="msd_approval">
+          <attribute name="msd_approvalid" />
+          <attribute name="msd_approvaltitle" />
+          <attribute name="createdon" />
+          <order attribute="msd_approvaltitle" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="msd_decision" />
+          <attribute name="msd_comments" />
+          <attribute name="msd_decidedon" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Approvals Ativos(as)" languagecode="1046" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

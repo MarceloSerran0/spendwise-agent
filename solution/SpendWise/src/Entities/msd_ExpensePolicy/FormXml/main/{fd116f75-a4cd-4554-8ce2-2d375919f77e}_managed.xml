@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{fd116f75-a4cd-4554-8ce2-2d375919f77e}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{692EC60F-16A6-46D9-AB83-01EF63AFDDFA}" IsUserDefined="1">
+          <labels>
+            <label description="Geral" languagecode="1046" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{BFD7CB1E-2A86-4064-ACEB-16EAA936DEA8}">
+                  <labels>
+                    <label description="Geral" languagecode="1046" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{7655B951-AC1B-4F23-A4AC-00CA2CF06495}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_policyname" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="msd_PolicyName" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{A8F0847D-3728-4807-9F56-FA5C731618F3}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6fcbf024-b714-4720-aa45-d5b0a742c4fe}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_category" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="msd_category" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0527506f-95b8-43ad-a0db-5f3ed0f53f09}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_maxamountusd" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="msd_maxamountusd" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f61ca1fe-3de8-415c-a39e-23e712157eb2}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_requiresreceipt" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="msd_requiresreceipt" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2fd3b4c1-3afe-437a-992c-2b68060aa2da}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_approvalthresholdusd" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="msd_approvalthresholdusd" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{57782aed-8fb9-40df-99ea-74b266738771}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_description" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="msd_description" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Informações" languagecode="1046" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Um formulário para esta entidade." languagecode="1046" />
+    </Descriptions>
+  </systemform>
+</forms>

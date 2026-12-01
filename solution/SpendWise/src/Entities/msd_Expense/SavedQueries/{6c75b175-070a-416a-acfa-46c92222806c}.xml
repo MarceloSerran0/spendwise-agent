@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{6c75b175-070a-416a-acfa-46c92222806c}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="msd_title" select="1" icon="1" preview="1">
+        <row name="result" id="msd_expenseid">
+          <cell name="msd_title" width="300" />
+          <cell name="msd_category" width="150" />
+          <cell name="msd_invoicedate" width="150" />
+          <cell name="msd_amount" width="150" />
+          <cell name="msd_currencycode" width="150" />
+          <cell name="msd_amountusd" width="150" />
+          <cell name="msd_aiconfidence" width="150" />
+          <cell name="msd_expensestatus" width="150" />
+          <cell name="msd_policyresult" width="150" />
+          <cell name="msd_policynotes" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="msd_expense">
+          <attribute name="msd_expenseid" />
+          <attribute name="msd_title" />
+          <attribute name="createdon" />
+          <order attribute="msd_title" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="msd_category" />
+          <attribute name="msd_invoicedate" />
+          <attribute name="msd_amount" />
+          <attribute name="msd_currencycode" />
+          <attribute name="msd_amountusd" />
+          <attribute name="msd_aiconfidence" />
+          <attribute name="msd_expensestatus" />
+          <attribute name="msd_policyresult" />
+          <attribute name="msd_policynotes" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Expenses Ativos(as)" languagecode="1046" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{9dbcb894-97d3-4abf-aaba-920e5d31c370}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="msd_name" select="1" icon="1" preview="1">
+        <row name="result" id="msd_vendorid">
+          <cell name="msd_name" width="300" />
+          <cell name="msd_taxid" width="150" />
+          <cell name="msd_country" width="150" />
+          <cell name="msd_isblocked" width="150" />
+          <cell name="msd_risklevel" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="msd_vendor">
+          <attribute name="msd_vendorid" />
+          <attribute name="msd_name" />
+          <attribute name="createdon" />
+          <order attribute="msd_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="msd_taxid" />
+          <attribute name="msd_country" />
+          <attribute name="msd_isblocked" />
+          <attribute name="msd_risklevel" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Vendors Ativos(as)" languagecode="1046" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{2730cd54-6333-439b-acdc-7d2a0d3c536c}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{8B64B32E-CB72-4BC5-9842-34DE8F954662}" IsUserDefined="1">
+          <labels>
+            <label description="Geral" languagecode="1046" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{71204581-973F-48E2-9C8A-9C000BB74D00}">
+                  <labels>
+                    <label description="Geral" languagecode="1046" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{C2260C9B-CA23-4EB5-88EA-81DFE9505AAB}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_approvaltitle" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="msd_ApprovalTitle" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{FB9B158D-488D-4200-9F87-96D50A2A0F67}">
+                        <labels>
+                          <label description="Proprietário" languagecode="1046" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0bcb033b-84bf-4f5f-b372-3d6820e46402}">
+                        <labels>
+                          <label description="Decision" languagecode="1046" />
+                        </labels>
+                        <control id="msd_decision" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="msd_decision" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{112b4f48-3c5d-4e7c-bdb9-a7131a1e4294}">
+                        <labels>
+                          <label description="Comments" languagecode="1046" />
+                        </labels>
+                        <control id="msd_comments" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="msd_comments" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ab3cf507-f83d-4970-986d-129ab2c1876c}">
+                        <labels>
+                          <label description="Decided On" languagecode="1046" />
+                        </labels>
+                        <control id="msd_decidedon" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="msd_decidedon" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Informações" languagecode="1046" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Um formulário para esta entidade." languagecode="1046" />
+    </Descriptions>
+  </systemform>
+</forms>

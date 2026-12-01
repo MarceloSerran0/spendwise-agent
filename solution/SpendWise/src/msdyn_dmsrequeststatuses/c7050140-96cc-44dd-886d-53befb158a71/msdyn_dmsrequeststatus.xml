@@ -1,0 +1,14 @@
+<msdyn_dmsrequeststatus msdyn_dmsrequeststatusid="c7050140-96cc-44dd-886d-53befb158a71">
+  <iscustomizable>1</iscustomizable>
+  <msdyn_errordetails>{"Version":"1.0","RequestErrorMessage":null,"RequestErrorCulprit":"User","EntityErrorDetails":[{"EntityName":"table","EntityErrorCulprit":"User","TaskErrors":[{"ErrorCode":-2147220890,"ErrorCodeHex":"0x80040266","ErrorName":"InvalidPrimaryKey","ErrorMessage":"Sales is not a valid primary id Guid value.","StatusCode":400,"OperationName":"RecordTransformation","ServiceRequestId":"00000000-0000-0000-0000-000000000000","ApiRequestId":"00000000-0000-0000-0000-000000000000","HelpLink":null,"InnerErrorMessage":null,"Culprit":"User","Identifier":"msd_expenseid eq null","IsSelfReferenceUpdateError":false,"ErrorLevel":"Task","ExceptionDetail":null,"RequestTimeUtc":"2026-12-01T18:24:00.7184478+00:00","RequestPayload":"{\"msd_category\": \"866380000\",\"msd_expensestatus\": \"866380005\",\"msd_policyresult\": \"866380000\",\"msd_costcenter.msd_costcenterid\": \"Sales\",\"msd_vendor.msd_vendorid\": \"Skyline Airlines\",\"msd_aiconfidence\": \"0.96\",\"msd_amount\": \"420.00\",\"msd_amountusd\": \"420.00\",\"msd_currencycode\": \"USD\",\"msd_invoicedate\": \"11/03/2026 03:00:00\",\"msd_policynotes\": \"Within travel limit and below approval threshold.\",\"msd_title\": \"Flight to New York client visit\"}"}]}],"RetryAfter":null}</msdyn_errordetails>
+  <msdyn_lookupfield_uploadrequest>
+    <msdyn_dmsrequestid>8398ca14-8aab-4405-9d40-913693c8bfa2</msdyn_dmsrequestid>
+  </msdyn_lookupfield_uploadrequest>
+  <msdyn_uploadendtime>12/1/2026 6:24:00 PM</msdyn_uploadendtime>
+  <msdyn_uploadstarttime>12/1/2026 6:24:00 PM</msdyn_uploadstarttime>
+  <msdyn_uploadstatus>PermanentFailed</msdyn_uploadstatus>
+  <msdyn_uploadstatusdetails>{"Version":"1.0","EntityStatusDetails":[{"EntityName":"table","EntityId":"b18de4ef-5c0a-45ad-b59e-44e556b365cc","Status":"Failed","StartTime":"2026-12-01T18:24:00.4298123+00:00","EndTime":"2026-12-01T18:24:00.7196904+00:00","CreatedRecords":0,"UpdatedRecords":0,"DeletedRecords":0,"ErrorRecords":1}]}</msdyn_uploadstatusdetails>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <timezoneruleversionnumber>4</timezoneruleversionnumber>
+</msdyn_dmsrequeststatus>

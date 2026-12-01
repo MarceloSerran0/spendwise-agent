@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{504f9ad1-f70c-4750-ae9f-48e44e3db719}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{63315CAF-94AE-487A-96FC-5B82A4889AD1}" IsUserDefined="1">
+          <labels>
+            <label description="Geral" languagecode="1046" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{C515520E-5373-40C1-9C91-7C46E0C19BF2}">
+                  <labels>
+                    <label description="Geral" languagecode="1046" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{70D1D8B1-E976-4D6B-8B88-55F3343F37D1}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="msd_Name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9119241A-60AF-4290-9E08-20013F452C03}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{de535a51-384b-4464-a0b3-390aa67fe061}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_taxid" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="msd_taxid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{452cd1d5-7e0e-452e-8d42-cea5f895014f}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_country" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="msd_country" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{23f2c523-dc3c-4276-b069-01fd7d4c9a4b}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_isblocked" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="msd_isblocked" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4c1f8b48-e461-4c32-86d7-e248358e8c97}">
+                        <labels>
+                          <label description="" languagecode="1046" />
+                        </labels>
+                        <control id="msd_risklevel" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="msd_risklevel" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Informações" languagecode="1046" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Um formulário para esta entidade." languagecode="1046" />
+    </Descriptions>
+  </systemform>
+</forms>

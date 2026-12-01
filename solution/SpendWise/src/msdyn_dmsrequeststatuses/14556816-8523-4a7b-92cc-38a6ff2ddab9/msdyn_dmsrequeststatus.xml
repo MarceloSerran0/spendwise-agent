@@ -1,0 +1,14 @@
+<msdyn_dmsrequeststatus msdyn_dmsrequeststatusid="14556816-8523-4a7b-92cc-38a6ff2ddab9">
+  <iscustomizable>1</iscustomizable>
+  <msdyn_errordetails>{"Version":"1.0","RequestErrorMessage":null,"RequestErrorCulprit":"User","EntityErrorDetails":[{"EntityName":"table","EntityErrorCulprit":"User","TaskErrors":[{"ErrorCode":-2147203051,"ErrorCodeHex":"0x80044815","ErrorName":"InvalidAttributeDataType","ErrorMessage":"There is a data type mismatch between the dataflow's source query column value and the destination entity field type. The source query column that is mapped to the Common Data Service msd_vendor entity's msd_isblocked field contained No but the Table's field requires BooleanType data type.","StatusCode":400,"OperationName":"RecordTransformation","ServiceRequestId":"00000000-0000-0000-0000-000000000000","ApiRequestId":"00000000-0000-0000-0000-000000000000","HelpLink":null,"InnerErrorMessage":null,"Culprit":"User","Identifier":"msd_vendorid eq null","IsSelfReferenceUpdateError":false,"ErrorLevel":"Task","ExceptionDetail":null,"RequestTimeUtc":"2026-12-01T18:12:43.0464162+00:00","RequestPayload":"{\"msd_risklevel\": \"866380000\",\"msd_isblocked\": \"No\",\"msd_country\": \"United States\",\"msd_name\": \"Skyline Airlines\",\"msd_taxid\": \"US-84-1029384\"}"}]}],"RetryAfter":null}</msdyn_errordetails>
+  <msdyn_lookupfield_uploadrequest>
+    <msdyn_dmsrequestid>97ed5a0e-8286-4658-bcc1-290a1a00ffe5</msdyn_dmsrequestid>
+  </msdyn_lookupfield_uploadrequest>
+  <msdyn_uploadendtime>12/1/2026 6:12:43 PM</msdyn_uploadendtime>
+  <msdyn_uploadstarttime>12/1/2026 6:12:42 PM</msdyn_uploadstarttime>
+  <msdyn_uploadstatus>PermanentFailed</msdyn_uploadstatus>
+  <msdyn_uploadstatusdetails>{"Version":"1.0","EntityStatusDetails":[{"EntityName":"table","EntityId":"f9284573-a5e7-4e1b-aae0-0712aa931e49","Status":"Failed","StartTime":"2026-12-01T18:12:42.7801504+00:00","EndTime":"2026-12-01T18:12:43.0469263+00:00","CreatedRecords":0,"UpdatedRecords":0,"DeletedRecords":0,"ErrorRecords":1}]}</msdyn_uploadstatusdetails>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <timezoneruleversionnumber>4</timezoneruleversionnumber>
+</msdyn_dmsrequeststatus>
