@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>msd_spendwise_6b5a2</Name>
+  <AppVersion>2026-12-01T21:34:05Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.26112.12.0</CreatedByClientVersion>
+  <MinClientVersion>3.26112.12.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","showStatusBar":"false","publisherVersion":"3.26112.12","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","m365CopilotSettingValue":"0","sienaVersion":"20261201T211539Z-3.26112.12.0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>RGBA(0,176,240,1)</BackgroundColor>
+  <DisplayName>SpendWise</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{"4d96daf0-29c1-459c-ae3e-4cc45dd47776":{"id":"/providers/microsoft.powerapps/apis/shared_logicflows","displayName":"Logic flows","iconUri":"https://static.powerapps.com/resource/ppcr/releases/v1.0.1827/1.0.1827.4908/logicflows/icon.png","dataSources":["ExtractInvoiceData"],"dependencies":["0732ee37-9b74-4808-89b4-74b21f1215f2"],"dependents":[],"parameterHints":{"workflowName":{"value":"b9a4a62f-10dd-4fff-841d-d46b89ccf54e"},"workflowEntityId":{"value":"c817ea40-c7ed-f111-84ea-7ced8db0fe1c"},"workflowDisplayName":{"value":"Extract Invoice Data"},"0732ee37-9b74-4808-89b4-74b21f1215f2":{"value":"shared_commondataserviceforapps"}},"parameterHintsV2":{"workflowName":{"value":"b9a4a62f-10dd-4fff-841d-d46b89ccf54e"},"workflowEntityId":{"value":"c817ea40-c7ed-f111-84ea-7ced8db0fe1c"},"workflowDisplayName":{"value":"Extract Invoice Data"},"shared_commondataserviceforapps":{"value":"0732ee37-9b74-4808-89b4-74b21f1215f2"}},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard"},"0732ee37-9b74-4808-89b4-74b21f1215f2":{"id":"/providers/microsoft.powerapps/apis/shared_commondataserviceforapps","displayName":"Microsoft Dataverse","iconUri":"https://static.powerapps.com/resource/ppcr/releases/v1.0.1836/1.0.1836.5148/commondataserviceforapps/icon.png","dataSources":[],"dependencies":[],"dependents":["4d96daf0-29c1-459c-ae3e-4cc45dd47776"],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Premium","authenticationType":"Oauth"}}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified","environmentVariableName":""}},"dataSources":{"Expenses":{"entitySetName":"msd_expenses","logicalName":"msd_expense"},"msd_vendors":{"entitySetName":"msd_vendors","logicalName":"msd_vendor"},"Vendors":{"entitySetName":"msd_vendors","logicalName":"msd_vendor"},"msd_costcenters":{"entitySetName":"msd_costcenters","logicalName":"msd_costcenter"},"Cost Centers":{"entitySetName":"msd_costcenters","logicalName":"msd_costcenter"},"msd_expensepolicies":{"entitySetName":"msd_expensepolicies","logicalName":"msd_expensepolicy"},"Expense Policies":{"entitySetName":"msd_expensepolicies","logicalName":"msd_expensepolicy"},"msd_approvals":{"entitySetName":"msd_approvals","logicalName":"msd_approval"},"Approvals":{"entitySetName":"msd_approvals","logicalName":"msd_approval"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"dependencyid":"c817ea40-c7ed-f111-84ea-7ced8db0fe1c","componenttype":29,"componenttypeplatformname":"Workflow"},{"logicalname":"msd_expense","componenttype":1},{"logicalname":"msd_vendor","componenttype":1},{"logicalname":"msd_costcenter","componenttype":1},{"logicalname":"msd_expensepolicy","componenttype":1},{"logicalname":"msd_approval","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/msd_spendwise_6b5a2_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/msd_spendwise_6b5a2_DocumentUri.msapp</DocumentUri>
+  <AdditionalUris>
+    <AdditionalUri>/CanvasApps/msd_spendwise_6b5a2_AdditionalUris0_identity.json</AdditionalUri>
+  </AdditionalUris>
+</CanvasApp>

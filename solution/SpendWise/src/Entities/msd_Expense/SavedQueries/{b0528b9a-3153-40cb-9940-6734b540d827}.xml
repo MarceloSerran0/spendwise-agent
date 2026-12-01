@@ -12,6 +12,11 @@
         <row name="result" id="msd_expenseid">
           <cell name="msd_title" width="300" />
           <cell name="createdon" width="125" />
+          <cell name="msd_invoicefile" width="108" />
+          <cell name="msd_expensenumber" width="137" />
+          <cell name="msd_submittedby" width="118" />
+          <cell name="msd_vendor" width="100" />
+          <cell name="msd_costcenter" width="107" />
         </row>
       </grid>
     </layoutxml>
@@ -26,6 +31,11 @@
           <filter type="and">
             <condition attribute="statecode" operator="eq" value="1" />
           </filter>
+          <attribute name="msd_invoicefile" />
+          <attribute name="msd_expensenumber" />
+          <attribute name="msd_submittedby" />
+          <attribute name="msd_vendor" />
+          <attribute name="msd_costcenter" />
         </entity>
       </fetch>
     </fetchxml>

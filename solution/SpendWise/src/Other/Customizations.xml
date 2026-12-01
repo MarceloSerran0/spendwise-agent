@@ -11,6 +11,7 @@
   <optionsets />
   <CustomControls />
   <EntityDataProviders />
+  <CanvasApps />
   <connectionreferences>
     <connectionreference connectionreferencelogicalname="msd_sharedcommondataserviceforapps_42165">
       <connectionreferencedisplayname>Microsoft Dataverse SpendWise-42165</connectionreferencedisplayname>

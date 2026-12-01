@@ -13,13 +13,16 @@
           <cell name="msd_title" width="300" />
           <cell name="msd_category" width="150" />
           <cell name="msd_invoicedate" width="150" />
-          <cell name="msd_amount" width="150" />
           <cell name="msd_currencycode" width="150" />
-          <cell name="msd_amountusd" width="150" />
           <cell name="msd_aiconfidence" width="150" />
           <cell name="msd_expensestatus" width="150" />
           <cell name="msd_policyresult" width="150" />
           <cell name="msd_policynotes" width="150" />
+          <cell name="msd_invoicefile" width="108" />
+          <cell name="msd_expensenumber" width="137" />
+          <cell name="msd_submittedby" width="118" />
+          <cell name="msd_vendor" width="100" />
+          <cell name="msd_costcenter" width="107" />
         </row>
       </grid>
     </layoutxml>
@@ -36,13 +39,16 @@
           </filter>
           <attribute name="msd_category" />
           <attribute name="msd_invoicedate" />
-          <attribute name="msd_amount" />
           <attribute name="msd_currencycode" />
-          <attribute name="msd_amountusd" />
           <attribute name="msd_aiconfidence" />
           <attribute name="msd_expensestatus" />
           <attribute name="msd_policyresult" />
           <attribute name="msd_policynotes" />
+          <attribute name="msd_invoicefile" />
+          <attribute name="msd_expensenumber" />
+          <attribute name="msd_submittedby" />
+          <attribute name="msd_vendor" />
+          <attribute name="msd_costcenter" />
         </entity>
       </fetch>
     </fetchxml>

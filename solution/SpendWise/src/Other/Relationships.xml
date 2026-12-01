@@ -33,7 +33,6 @@
   <EntityRelationship Name="team_msd_expensepolicy" />
   <EntityRelationship Name="team_msd_vendor" />
   <EntityRelationship Name="TransactionCurrency_msd_CostCenter" />
-  <EntityRelationship Name="TransactionCurrency_msd_Expense" />
   <EntityRelationship Name="TransactionCurrency_msd_ExpensePolicy" />
   <EntityRelationship Name="user_msd_approval" />
   <EntityRelationship Name="user_msd_costcenter" />
