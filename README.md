@@ -10,7 +10,7 @@ Power Apps · Dataverse · Power Automate · AI Builder · Copilot Studio · Pyt
 ## Progress
 - [x] Dataverse data model (5 tables, relationships, sample data)
 - [x] Invoice extraction flow (AI Builder)
-- [ ] Canvas app
+- [x] Canvas app
 - [ ] Python MCP server (currency conversion, vendor risk)
 - [ ] Copilot Studio agent
 - [ ] Approval flow
