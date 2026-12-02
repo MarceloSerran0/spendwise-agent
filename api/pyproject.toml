@@ -1,0 +1,34 @@
+[project]
+name = "spendwise-mcp"
+version = "0.1.0"
+description = "MCP server with currency conversion and vendor risk tools for the SpendWise expense agent"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3,<3",
+    "httpx>=0.27",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "respx>=0.21",
+]
+
+[project.scripts]
+spendwise-mcp = "spendwise_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["spendwise_mcp*"]
+
+[tool.setuptools.package-data]
+spendwise_mcp = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "strict"

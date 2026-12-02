@@ -1,0 +1,2 @@
+[console_scripts]
+spendwise-mcp = spendwise_mcp.server:main

@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+spendwise_mcp/__init__.py
+spendwise_mcp/currency.py
+spendwise_mcp/server.py
+spendwise_mcp/vendors.py
+spendwise_mcp.egg-info/PKG-INFO
+spendwise_mcp.egg-info/SOURCES.txt
+spendwise_mcp.egg-info/dependency_links.txt
+spendwise_mcp.egg-info/entry_points.txt
+spendwise_mcp.egg-info/requires.txt
+spendwise_mcp.egg-info/top_level.txt
+spendwise_mcp/data/vendors.json
+tests/test_currency.py
+tests/test_vendors.py

@@ -1,0 +1,12 @@
+[
+  {"name": "Skyline Airlines", "tax_id": "US-84-1029384", "country": "United States", "is_blocked": false, "risk_level": "Low"},
+  {"name": "Grand Harbor Hotel", "tax_id": "US-77-5512093", "country": "United States", "is_blocked": false, "risk_level": "Low"},
+  {"name": "Bella Cucina Restaurant", "tax_id": "IT-0938475610", "country": "Italy", "is_blocked": false, "risk_level": "Low"},
+  {"name": "CloudStack Software", "tax_id": "US-91-3348820", "country": "United States", "is_blocked": false, "risk_level": "Low"},
+  {"name": "DataViz Pro", "tax_id": "GB-552019384", "country": "United Kingdom", "is_blocked": false, "risk_level": "Medium"},
+  {"name": "OfficeHub Supplies", "tax_id": "BR-12.345.678/0001-90", "country": "Brazil", "is_blocked": false, "risk_level": "Low"},
+  {"name": "Metro Taxi Co", "tax_id": "BR-98.765.432/0001-10", "country": "Brazil", "is_blocked": false, "risk_level": "Medium"},
+  {"name": "Paris Conference Center", "tax_id": "FR-83920193847", "country": "France", "is_blocked": false, "risk_level": "Low"},
+  {"name": "Shadow Supplies Ltd", "tax_id": "XX-0000000", "country": "Unknown", "is_blocked": true, "risk_level": "High", "reason": "Blocked by Finance: no valid tax registration found."},
+  {"name": "QuickCash Traders", "tax_id": "XX-1111111", "country": "Unknown", "is_blocked": true, "risk_level": "High", "reason": "Blocked by Finance: requests wire transfers to personal accounts."}
+]
